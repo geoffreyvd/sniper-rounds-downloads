@@ -2,6 +2,8 @@
 
 **[Download the latest Android APK](https://github.com/geoffreyvd/sniper-rounds-downloads/releases/latest/download/sniper-rounds.apk)**
 
+**[Download the Windows build on itch.io](https://solobologames.itch.io/scopes-and-shields)**
+
 [Release notes and previous builds](https://github.com/geoffreyvd/sniper-rounds-downloads/releases)
 
 ## Install
